@@ -1,5 +1,3 @@
-A culmination of code written by the San Diego Taxpayers Educational Foundation to conduct an analysis on Police, Firefighter, Teachers, and Engineers and their respective labor union financial backings.
-Below is a summary of each file in repo 10/14/2024
 
 **ContributionDataExtraction.py**
 - Purpose: Data merging PAC datasets
